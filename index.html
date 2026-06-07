@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WillpowerTN — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1c2b24; background: #f6f9f7;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; color: #15803d; }
+    .updated { color: #5b6b63; font-size: .9rem; margin-top: 0; }
+    code { background: #e7efe9; padding: .1em .35em; border-radius: 4px; font-size: .9em; }
+    a { color: #15803d; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .35rem 0; }
+  </style>
+</head>
+<body>
+  <h1>WillpowerTN — Privacy Policy</h1>
+  <p class="updated">Last updated: 7 June 2026</p>
+
+  <p>WillpowerTN is a website blocker that runs entirely inside your browser. It is
+  built so that <strong>none of your data ever leaves your device.</strong></p>
+
+  <h2>What we collect</h2>
+  <p><strong>Nothing.</strong> WillpowerTN has no servers, no analytics, no accounts,
+  and no tracking. We never receive any of your information.</p>
+
+  <h2>What is stored on your device</h2>
+  <p>The extension uses your browser's local extension storage
+  (<code>chrome.storage.local</code>) to save the following <strong>only on your own
+  computer</strong>:</p>
+  <ul>
+    <li>Your blocklist (the domains you choose to block) and quick-add categories.</li>
+    <li>Your settings: blocking on/off, schedule, SafeSearch toggle, friction settings,
+    and temporary-unlock state.</li>
+    <li>A <strong>salted hash</strong> of your password (PBKDF2-SHA256, 150,000
+    iterations). Your password itself is never stored and cannot be recovered from the
+    hash.</li>
+    <li>A cached copy of a public adult-content domain list (see below).</li>
+  </ul>
+  <p>This data never leaves your browser profile. Uninstalling the extension removes it.</p>
+
+  <h2>Network access</h2>
+  <p>WillpowerTN makes one kind of network request: it downloads a public, text-format
+  list of adult-content domains (from
+  <a href="https://github.com/blocklistproject/Lists">The Blocklist Project</a> on GitHub)
+  so it can block them, and refreshes that list about once a week. This download
+  <strong>only fetches data — no code is downloaded or executed</strong> — and it sends no
+  information about you. No browsing history, URLs, or personal data are transmitted at
+  any point.</p>
+
+  <h2>Why each permission is needed</h2>
+  <ul>
+    <li><strong>declarativeNetRequest + access to all sites</strong> — to block
+    navigations to your blocked sites and to adult-content domains, and to enforce
+    SafeSearch. Blocking uses declarative rules; the extension does not read the content
+    of the pages you visit.</li>
+    <li><strong>storage / unlimitedStorage</strong> — to save your settings and the
+    (large) adult-domain list locally.</li>
+    <li><strong>alarms</strong> — to re-apply your schedule and temporary unlocks when the
+    time changes, and to refresh the adult list weekly.</li>
+    <li><strong>tabs</strong> — to read the current tab's address so the popup can offer to
+    block the current site. No browsing history is collected.</li>
+  </ul>
+
+  <h2>Children &amp; families</h2>
+  <p>WillpowerTN includes permanent adult-content filtering and SafeSearch enforcement,
+  making it suitable for shared and family devices.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <strong>willpowertn.app@gmail.com</strong></p>
+</body>
+</html>
